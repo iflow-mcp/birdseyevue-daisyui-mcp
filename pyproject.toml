@@ -1,0 +1,13 @@
+[project]
+name = "iflow-mcp_birdseyevue_daisyui-mcp"
+version = "0.1.0"
+description = "A token‑friendly local MCP server for DaisyUI component documentation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=0.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
